@@ -4,8 +4,7 @@ static void	ft_print_line(char *label, long long start, long long end, int odd){
 	int	found;
 
 	found = 0;
-	while (start <= end)
-	{
+	while (start <= end){
 		if ((start % 2 != 0) == odd){
 			if (found == 0)
 				printf("%s : ", label);
