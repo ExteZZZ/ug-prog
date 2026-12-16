@@ -1,5 +1,4 @@
 #include <stdio.h>
-
 void	ft_print_even_numbers_in_range(int start, int end)
 {
 	int	step;
@@ -22,6 +21,4 @@ void	ft_print_even_numbers_in_range(int start, int end)
 			break ;
 		start += step;
 	}
-	if (first == 0)
-		printf("\n");
 }
